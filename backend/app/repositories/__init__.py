@@ -1,0 +1,2 @@
+from .slot_repository import SlotRepository
+from .booking_repository import BookingRepository
